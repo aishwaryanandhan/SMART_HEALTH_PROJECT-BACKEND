@@ -1,0 +1,7 @@
+streamlit
+streamlit-chat
+streamlit-option-menu
+pillow
+requests
+python-dotenv
+pandas

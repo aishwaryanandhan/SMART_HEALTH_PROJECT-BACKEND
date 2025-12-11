@@ -1,0 +1,9 @@
+motor
+google-genai
+fastapi
+uvicorn
+pydantic
+httpx
+bcrypt==4.0.1
+passlib
+jose
